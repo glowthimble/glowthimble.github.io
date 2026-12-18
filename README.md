@@ -1,2 +1,5 @@
-# glowthimble.github.io
-Official website for Glowthimble Studio, with Jarloom’s privacy policy and AdMob app-ads.txt.
+# Glow Thimble — Pluffies
+
+[Pluffies privacy policy and support](https://glowthimble.github.io/)
+
+[Authorized advertising sellers](https://glowthimble.github.io/app-ads.txt)
